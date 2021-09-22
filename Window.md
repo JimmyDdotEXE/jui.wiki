@@ -1,4 +1,4 @@
-h[Window.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/Window.h)\
+[Window.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/Window.h)\
 [Window.cpp](https://github.com/JimmyDdotEXE/jui/blob/main/src/Window.cpp)
 
 A window to display objects and handle events.
