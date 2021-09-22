@@ -1,14 +1,12 @@
-# View
-
-[View.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/controls/View.h)
+[View.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/controls/View.h)\
 [View.cpp](https://github.com/JimmyDdotEXE/jui/blob/main/src/controls/View.cpp)
 
 A View is a control for viewing DrawObjects and Controls in a scrollable space.
 It is derived from the Control class and inherits its members.
 
-'''
+```
 View(int x, int y, uint w, uint h);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -20,7 +18,7 @@ h | height
 
 
 
-## Member Variables
+# Member Variables
 
 Member | Description
 -------|------------
@@ -43,51 +41,51 @@ std::vector<Control *> controls | all Controls being handled by the View
 
 
 
-## Public Functions
+# Public Functions
 
-### setViewWidth
+## setViewWidth
 
 Sets the width of the content in the View.
 
-'''
+```
 bool setViewWidth(uint w);
-'''
+```
 
 Parameter | Description
 ----------|------------
 w | new width of the content
 
-### setViewHeight
+## setViewHeight
 
 Sets the height of the content in the View.
 
-'''
+```
 bool setViewHeight(uint h);
-'''
+```
 
 Parameter | Description
 ----------|------------
 h | new height of the content
 
-### setVerticalLock
+## setVerticalLock
 
 Sets if the content can be scrolled vertically.
 
-'''
+```
 bool setVerticalLock(bool b);
-'''
+```
 
 Parameter | Description
 ----------|------------
 b | is the content prevented from being vertically scrolled?
 
-### setHorizontalLock
+## setHorizontalLock
 
 Sets if the content can be scrolled horizontally.
 
-'''
+```
 bool setHorizontalLock(bool b);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -95,13 +93,13 @@ b | is the content prevented from being horizontally scrolled?
 
 
 
-### clear
+## clear
 
 Sets the color to clear the screen with.
 
-'''
+```
 bool clear(Color color=Color());
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -109,13 +107,13 @@ color | Color to clear the screen with. Defaults to transparent
 
 
 
-### drawObject
+## drawObject
 
 Adds a DrawObject to the View's draw queue.
 
-'''
+```
 bool drawObject(DrawObject *object);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -123,25 +121,25 @@ object | pointer to the object to add the the draw queue
 
 
 
-### addControl
+## addControl
 
 Add a control to the View.
 
-'''
+```
 bool addControl(Control *control);
-'''
+```
 
 Parameter | Description
 ----------|------------
 control | control to be added
 
-### removeControl
+## removeControl
 
 Remove a control from the View.
 
-'''
+```
 bool removeControl(Control *control);
-'''
+```
 
 Parameter | Description
 ----------|------------

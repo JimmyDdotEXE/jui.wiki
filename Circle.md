@@ -1,13 +1,11 @@
-# Circle
-
-[Circle.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/objects/Circle.h)
+[Circle.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/objects/Circle.h)\
 [Circle.cpp](https://github.com/JimmyDdotEXE/jui/blob/main/src/objects/Circle.cpp)
 
 The Circle class is derived from the DrawObject class.
 
-'''
+```
 Circle(int x, int y, uint r, Color color=Color());
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -18,7 +16,7 @@ color | Fill color. Defaults to transparent
 
 
 
-## Member Variables
+# Member Variables
 
 Member | Description
 -------|------------
@@ -26,45 +24,45 @@ uint radius | radius of the circle
 Color fillColor | color of the circle
 
 
-## Public Functions
+# Public Functions
 
-### getRadius
+## getRadius
 
 Tells the radius of the circle.
 
-'''
+```
 int getRadius();
-'''
+```
 
-### getFillColor
+## getFillColor
 
 Tells the color of the cirlce.
 
-'''
+```
 Color getFillColor();
-'''
+```
 
 
 
-### setRadius
+## setRadius
 
 Set the radius of of the circle.
 
-'''
+```
 bool setRadius(uint r);
-'''
+```
 
 Parameter | Description
 ----------|------------
 r | new radius of the circle
 
-### setFillColor
+## setFillColor
 
 Set the color of the circle.
 
-'''
+```
 bool setFillColor(Color color);
-'''
+```
 
 Parameter | Description
 ----------|------------

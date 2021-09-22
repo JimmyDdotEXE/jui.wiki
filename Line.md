@@ -1,13 +1,11 @@
-# Line
-
-[Line.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/objects/Line.h)
+[Line.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/objects/Line.h)\
 [Line.cpp](https://github.com/JimmyDdotEXE/jui/blob/main/src/objects/Line.cpp)
 
 The Line class is derived from the DrawObject class.
 
-'''
+```
 Line(int x, int y, uint len, Color colo, e_Orien orien);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -17,13 +15,13 @@ len | length
 colo | color
 orien | orientation
 
-'''
+```
 typedef enum{HORIZONTAL, VERTICAL} e_Orien;
-'''
+```
 
 
 
-## Member Variables
+# Member Variables
 
 Member | Description
 -------|------------
@@ -32,45 +30,45 @@ uint length | line length
 Color color | color of the line
 
 
-## Public Functions
+# Public Functions
 
-### getLength
+## getLength
 
 Returns the length of the line in pixels.
 
-'''
+```
 int getLength();
-'''
+```
 
-### getColor
+## getColor
 
 Returns the Color of the line.
 
-'''
+```
 Color getColor();
-'''
+```
 
 
 
-### setLength
+## setLength
 
 Sets the length of the line in pixels.
 
-'''
+```
 bool setLength(uint len);
-'''
+```
 
 Parameter | Description
 ----------|------------
 len | new length of the line
 
-### setColor
+## setColor
 
 Set the Color of the line.
 
-'''
+```
 bool setColor(Color colo);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -79,10 +77,10 @@ colo | new Color of the line
 
 
 
-### rotate
+## rotate
 
 Rotate the line 90 degrees.
 
-'''
+```
 void rotate();
-'''
+```

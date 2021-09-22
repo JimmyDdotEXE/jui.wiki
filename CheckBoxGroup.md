@@ -1,14 +1,12 @@
-# CheckBoxGroup
-
-[CheckBoxGroup.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/controls/CheckBoxGroup.h)
+[CheckBoxGroup.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/controls/CheckBoxGroup.h)\
 [CheckBoxGroup.cpp](https://github.com/JimmyDdotEXE/jui/blob/main/src/controls/CheckBoxGroup.cpp)
 
 A CheckBoxGroup is used to select multiple option from a group of CheckBoxes.
 It is derived from the Control class and inherits its members.
 
-'''
+```
 CheckBoxGroup(int x, int y, std::string lab, std::vector<std::string> b={});
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -20,7 +18,7 @@ b | vector of labels for the group's CheckBoxes
 
 
 
-## Member Variables
+# Member Variables
 
 Member | Description
 -------|------------
@@ -30,45 +28,45 @@ std::vector<CheckBox *> boxes | all the CheckBoxes in the group
 
 
 
-## Public Functions
+# Public Functions
 
-### getLabel
+## getLabel
 
 Returns the label of the CheckBoxGroup.
 
-'''
+```
 std::string getLabel();
-'''
+```
 
-### getSelection
+## getSelection
 
 Returns the labels of all the selected CheckBoxes.
 
-'''
+```
 std::vector<std::string> getSelection();
-'''
+```
 
 
 
-### setLabel
+## setLabel
 
 Sets the text label of the CheckBoxGroup.
 
-'''
+```
 bool setLabel(std::string lab);
-'''
+```
 
 Parameter | Description
 ----------|------------
 lab | new text label of the CheckBoxGroup
 
-### setSelection
+## setSelection
 
 Sets which CheckBoxes are selected.
 
-'''
+```
 bool setSelection(std::vector<std::string> s);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -76,13 +74,13 @@ s | the labels of which CheckBoxes to select
 
 
 
-### addBox
+## addBox
 
 Adds a CheckBox to the group.
 
-'''
+```
 bool addBox(std::string b);
-'''
+```
 
 Parameter | Description
 ----------|------------

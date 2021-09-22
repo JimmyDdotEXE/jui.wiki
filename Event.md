@@ -1,6 +1,4 @@
-# Event
-
-[Event.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/Event.h)
+[Event.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/Event.h)\
 [Event.cpp](https://github.com/JimmyDdotEXE/jui/blob/main/src/Event.cpp)
 
 Events are used by the Window and its Controls to handle and interpret user interactions.
@@ -9,9 +7,9 @@ Each Event functions as the head of a list with a tail list of the previous Even
 
 
 
-## Type Definitions
+# Type Definitions
 
-'''
+```
 typedef enum{
 	e_MOUSEPRESS,
 	e_CLICK,
@@ -23,54 +21,54 @@ typedef enum{
 	e_KEYPRESS,
 	e_TEXTENTRY
 } EVENT_EventType;
-'''
+```
 
-'''
+```
 typedef enum{
 	b_LEFT,
 	b_RIGHT,
 	b_MIDDLE
 } EVENT_Button;
-'''
+```
 
-'''
+```
 typedef enum{
 	c_SINGLE,
 	c_DOUBLE,
 	c_TRIPLE
 } EVENT_Click;
-'''
+```
 
-'''
+```
 typedef enum{
 	w_UP,
 	w_DOWN,
 	w_LEFT,
 	w_RIGHT
 } EVENT_ScrollDirection;
-'''
+```
 
-'''
+```
 typedef enum{
 	s_UP,
 	s_DOWN
 } EVENT_State;
-'''
+```
 
-'''
+```
 typedef enum{
 	m_NONE,
 	m_SHIFT,
 	m_CONTROL,
 	m_ALT
 } EVENT_Modifier;
-'''
+```
 
 
 
-'''
+```
 Event(int x, int y, EVENT_Button b, EVENT_State s, Event *t=NULL);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -80,9 +78,9 @@ b | button of Event
 s | button state
 t | tail of previous Events. Defaults to NULL
 
-'''
+```
 Event(int x, int y, EVENT_Button b, EVENT_Click c, Event *t=NULL);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -92,9 +90,9 @@ b | button of Event
 c | number of button clicks
 t | tail of previous Events. Defaults to NULL
 
-'''
+```
 Event(int x, int y, int oldX, int oldY, Event *t=NULL);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -104,9 +102,9 @@ oldX | X position of previous Event
 oldY | Y position of previous Event
 t | tail of previous Events. Defaults to NULL
 
-'''
+```
 Event(int x, int y, int oldX, int oldY, EVENT_Button b, Event *t=NULL);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -117,9 +115,9 @@ oldY | Y position of previous Event
 b | button of the Event
 t | tail of previous Events. Defaults to NULL
 
-'''
+```
 Event(int x, int y, Event *t=NULL);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -127,9 +125,9 @@ x | X position of Event
 y | Y position of Event
 t | tail of previous Events. Defaults to NULL
 
-'''
+```
 Event(int x, int y, EVENT_Button b, Event *t=NULL);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -138,9 +136,9 @@ y | Y position of Event
 b | button of the Event
 t | tail of previous Events. Defaults to NULL
 
-'''
+```
 Event(int x, int y, EVENT_ScrollDirection s, EVENT_Modifier m, Event *t=NULL);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -150,9 +148,9 @@ s | direction of the scroll wheel
 m | modifier key being held
 t | tail of previous Events. Defaults to NULL
 
-'''
+```
 Event(SDL_Keycode k, EVENT_State s, EVENT_Modifier m, Event *t=NULL);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -161,9 +159,9 @@ s | state of the key
 m | modifier key being held
 t | tail of previous Events. Defaults to NULL
 
-'''
+```
 Event(std::string s, Event *t=NULL);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -172,7 +170,7 @@ t | tail of previous Events. Defaults to NULL
 
 
 
-## Member Variables
+# Member Variables
 
 Member | Description
 -------|------------
@@ -195,158 +193,158 @@ Event *tail | tail made of previous Events
 
 
 
-## Public Functions
+# Public Functions
 
-### getType
+## getType
 
 Returns the type of Event.
 
-'''
+```
 EVENT_EventType getType();
-'''
+```
 
-### getButton
+## getButton
 
 Returns the mouse button of the Event.
 
-'''
+```
 EVENT_Button getButton();
-'''
+```
 
-### getClick
+## getClick
 
 Returns the number of clicks of the mouse button.
 
-'''
+```
 EVENT_Click getClick();
-'''
+```
 
-### getMouseState
+## getMouseState
 
 Returns the state of the mouse button.
 
-'''
+```
 EVENT_State getMouseState();
-'''
+```
 
-### getScrollDirection
+## getScrollDirection
 
 Returns the direction of a scroll event.
 
-'''
+```
 EVENT_ScrollDirection getScrollDirection();
-'''
+```
 
-### getKey
+## getKey
 
 Returns the SDL_KeyCode of the Event.
 
-'''
+```
 SDL_KeyCode getKey();
-'''
+```
 
-### getKeyState
+## getKeyState
 
 Returns the state of the key of the Event.
 
-'''
+```
 EVENT_State getKeyState();
-'''
+```
 
-### getModifier
+## getModifier
 
 Returns the modifier key being held.
 
-'''
+```
 EVENT_Modifier getModifier();
 
-'''
+```
 
-### getText
+## getText
 
 Returns the string entered during a text entry event.
 
-'''
+```
 std::string getText();
-'''
+```
 
-### getX
+## getX
 
 Returns the X position of the Event.
 
-'''
+```
 int getX();
-'''
+```
 
-### getY
+## getY
 
 Returns the Y position of the Event.
 
-'''
+```
 int getY();
-'''
+```
 
-### getPreviousX
+## getPreviousX
 
 Returns the X position of the previous Event.
 
-'''
+```
 int getPreviousX();
-'''
+```
 
-### getPreviousY
+## getPreviousY
 
 Returns the Y position of the previous Event.
 
-'''
+```
 int getPreviousY();
-'''
+```
 
-### getTimeStamp
+## getTimeStamp
 
 Returns the time stamp of the Event.
 
-'''
+```
 uint getTimeStamp();
-'''
+```
 
-### getControl
+## getControl
 
 Returns a pointer to the Control that generated the Event.
 
-'''
+```
 Control *getControl();
-'''
+```
 
-### getTail
+## getTail
 
 Returns the tail of the Event linked list made of previous Events.
 
-'''
+```
 Event *getTail();
-'''
+```
 
 
 
-### setControl
+## setControl
 
 Sets the Control that claims the Event.
 
-'''
+```
 bool setControl(Control *c);
-'''
+```
 
 Parameter | Description
 ----------|------------
 c | Control that claims the Event
 
-### setTail
+## setTail
 
 Sets the linked list of previous Events.
 
-'''
+```
 bool setTail(Event *t);
-'''
+```
 
 Parameter | Description
 ----------|------------

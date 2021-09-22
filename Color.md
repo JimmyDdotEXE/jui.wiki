@@ -1,13 +1,11 @@
-# Color
-
-[Color.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/Color.h)
+[Color.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/Color.h)\
 [Color.cpp](https://github.com/JimmyDdotEXE/jui/blob/main/src/Color.cpp)
 
 Stores color values.
 
-'''
+```
 Color(uchar r, uchar g, uchar b, uchar a=0xFF);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -16,9 +14,9 @@ g | green value
 b | blue value
 a | alpha value. Defaults to 0xFF or 255
 
-'''
+```
 Color(uint color=0x00000000);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -27,7 +25,7 @@ color | color value as 32 bit unsigned int. Defaults to 0x00000000 or 0
 
 
 
-## Member Variables
+# Member Variables
 
 Member | Description
 -------|------------
@@ -38,105 +36,105 @@ uchar alpha | alpha value
 
 
 
-## Public Functions
+# Public Functions
 
-### getRed
+## getRed
 
 Returns the red value of the color.
 
-'''
+```
 uchar getRed();
-'''
+```
 
-### getGreen
+## getGreen
 
 Returns the green value of the color.
 
-'''
+```
 uchar getGreen();
-'''
+```
 
-### getBlue
+## getBlue
 
 Returns the blue value of the color.
 
-'''
+```
 uchar getBlue();
-'''
+```
 
-### getAlpha
+## getAlpha
 
 Returns the alpha value of the color.
 
-'''
+```
 uchar getAlpha();
-'''
+```
 
-### getUint
+## getUint
 
 Returns the 32 bit color value.
 
-'''
+```
 int getUInt();
-'''
+```
 
 
 
-### setRed
+## setRed
 
 Sets red value of the Color.
 
-'''
+```
 void setRed(uchar r);
-'''
+```
 
 Parameter | Description
 ----------|------------
 r | new red value
 
-### setGreen
+## setGreen
 
 Sets green value of the Color.
 
-'''
+```
 void setGreen(uchar g);
-'''
+```
 
 Parameter | Description
 ----------|------------
 g | new green value
 
-### setBlue
+## setBlue
 
 Sets blue value of the Color.
 
-'''
+```
 void setBlue(uchar b);
-'''
+```
 
 Parameter | Description
 ----------|------------
 b | new blue value
 
-### setAlpha
+## setAlpha
 
 Sets alpha value of the Color.
 
-'''
+```
 void setAlpha(uchar a);
-'''
+```
 
 Parameter | Description
 ----------|------------
 a | new alpha value
 
-### setUint
+## setUint
 
 Sets the 32 bit color value.
 
-'''
+```
 void setUint(uint color);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -144,10 +142,10 @@ color | new color value
 
 
 
-### invert
+## invert
 
 Inverts the red, green, and blue color values.
 
-'''
+```
 void invert();
-'''
+```

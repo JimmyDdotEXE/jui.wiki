@@ -1,13 +1,11 @@
-# Image
-
-[Image.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/objects/Image.h)
+[Image.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/objects/Image.h)\
 [Image.cpp](https://github.com/JimmyDdotEXE/jui/blob/main/src/objects/Image.cpp)
 
 The Image class is derived from the DrawObject class.
 
-'''
+```
 Image(int x, int y, std::string fileName);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -15,9 +13,9 @@ x | X position
 y | Y position
 fileName | path to the image file to load
 
-'''
+```
 Image(int x, int y, uint w, uint h, Color color=Color());
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -29,7 +27,7 @@ color | fill color of the image. Defaults to transparent
 
 
 
-## Member Variables
+# Member Variables
 
 Member | Description
 -------|------------
@@ -40,38 +38,38 @@ uint height | height
 uint scale | image scale
 
 
-## Public Functions
+# Public Functions
 
-### getPixel
+## getPixel
 
 Returns the color of the pixel at the given X and Y position of the image.
 
-'''
+```
 Color getPixel(uint x, uint y);
-'''
+```
 
 Parameter | Description
 ----------|------------
 x | X position
 y | Y position
 
-### getScale
+## getScale
 
 Tells the scale of the image in pixels.
 
-'''
+```
 int getScale();
-'''
+```
 
 
 
-### setPixel
+## setPixel
 
 Set the color of the pixel at the given X and Y position to the given Color.
 
-'''
+```
 bool setPixel(uint x, uint y, Color color);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -79,13 +77,13 @@ x | X position
 y | Y position
 color | new color for the chosen pixel
 
-### setScale
+## setScale
 
 Set the scale of the image in pixels.
 
-'''
+```
 bool setScale(uint s);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -94,13 +92,13 @@ s | new image scale
 
 
 
-### resize
+## resize
 
 Resizes the image.
 
-'''
+```
 bool resize(uint w, uint h, int xOff, int yOff, uint fillColor);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -113,13 +111,13 @@ fillColor | color to fill void space with
 
 
 
-### load
+## load
 
 Load an image from a file.
 
-'''
+```
 bool load(std::string fileName);
-'''
+```
 
 Parameter | Description
 ----------|------------

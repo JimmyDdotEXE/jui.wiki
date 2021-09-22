@@ -1,14 +1,12 @@
-# RadioButton
-
-[RadioButton.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/controls/RadioButton.h)
+[RadioButton.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/controls/RadioButton.h)\
 [RadioButton.cpp](https://github.com/JimmyDdotEXE/jui/blob/main/src/controls/RadioButton.cpp)
 
 A CheckBox is a control that is meant to be used as part of a CheckBoxGroup.
 It is derived from the Control class and inherits its members.
 
-'''
+```
 RadioButton(int x, int y, std::string lab);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -19,7 +17,7 @@ lab | Text label
 
 
 
-## Member Variables
+# Member Variables
 
 Member | Description
 -------|------------
@@ -30,45 +28,45 @@ Text *text | label of the RadioButton
 
 
 
-## Public Functions
+# Public Functions
 
-### getLabel
+## getLabel
 
 Returns the label of the RadioButton.
 
-'''
+```
 std::string getLabel();
-'''
+```
 
-### getPadding
+## getPadding
 
 Returns the numder of pixels between the Circle and the label.
 
-'''
+```
 int getPadding();
-'''
+```
 
 
 
-### setActive
+## setActive
 
 Sets if the control is active.
 
-'''
+```
 bool setActive(bool b);
-'''
+```
 
 Parameter | Description
 ----------|------------
 b | is the control active?
 
-### setLabel
+## setLabel
 
 Sets the text label of the RadioButton.
 
-'''
+```
 bool setLabel(std::string lab);
-'''
+```
 
 Parameter | Description
 ----------|------------

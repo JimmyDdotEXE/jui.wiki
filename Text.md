@@ -1,13 +1,11 @@
-# Text
-
-[Text.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/objects/Text.h)
+[Text.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/objects/Text.h)\
 [Text.cpp](https://github.com/JimmyDdotEXE/jui/blob/main/src/objects/Text.cpp)
 
 The Text class is derived from the DrawObject class.
 
-'''
+```
 Text(uint size, std::string s, Color c=Color(), bool wspace=false);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -16,9 +14,9 @@ s | string of the text
 c | color of the text. Defaults to transparent
 wSpace | does the font size take top white space into account. Defaults to false.
 
-'''
+```
 Text(int x, int y, uint size, std::string s, Color c=Color(), bool wSpace=false);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -31,7 +29,7 @@ wSpace | does the font size take top white space into account. Defaults to false
 
 
 
-## Member Variables
+# Member Variables
 
 Member | Description
 -------|------------
@@ -49,193 +47,193 @@ uint rightPadding | How much padding is to the right of the text when rendered
 
 
 
-## Public Functions
+# Public Functions
 
-### getFontSize
+## getFontSize
 
 Returns the size of the font used by the text.
 
-'''
+```
 int getFontSize();
-'''
+```
 
-### getWhitespace
+## getWhitespace
 
 Tells if the font size takes the font's top whitespace into account.
 
-'''
+```
 bool getWhitespace();
-'''
+```
 
-### getString
+## getString
 
 Returns the string of the text.
 
-'''
+```
 std::string getString();
-'''
+```
 
-### getColor
+## getColor
 
 Returns the color of the text.
 
-'''
+```
 Color getColor();
-'''
+```
 
-### getTopPadding
+## getTopPadding
 
 Returns how much padding is above the text.
 
-'''
+```
 int getTopPadding();
-'''
+```
 
-### getBottomPadding
+## getBottomPadding
 
 Returns how much padding is below the text.
 
-'''
+```
 int getBottomPadding();
-'''
+```
 
-### getLeftPadding
+## getLeftPadding
 
 Returns how much padding is to the left of the text.
 
-'''
+```
 int getLeftPadding();
-'''
+```
 
-### getRightPadding
+## getRightPadding
 
 Returns how much padding is to the right of the text.
 
-'''
+```
 int getRightPadding();
-'''
+```
 
-### getAscent
+## getAscent
 
 Returns how many pixels the text reaches above the baseline.
 
-'''
+```
 int getAscent();
-'''
+```
 
-### getDescent
+## getDescent
 
 Returns how many pixels the text reaches below the baseline.
 
-'''
+```
 int getDescent();
-'''
+```
 
 
 
-### setFontSize
+## setFontSize
 
 Sets the size of the font in pixels.
 
-'''
+```
 bool setFontSize(uint size);
-'''
+```
 
 Parameter | Description
 ----------|------------
 size | new size of the font
 
-### setWhitespace
+## setWhitespace
 
 Sets if the font size takes the top whitespace into account.
 
-'''
+```
 bool setWhitespace(bool w);
-'''
+```
 
 Parameter | Description
 ----------|------------
 w | does to top whitespace effect font size?
 
-### setString
+## setString
 
 Sets the string of the text.
 
-'''
+```
 bool setString(std::string s);
-'''
+```
 
 Parameter | Description
 ----------|------------
 s | new string of the Text
 
-### setColor
+## setColor
 
 Sets the color of the text.
 
-'''
+```
 bool setColor(Color c);
-'''
+```
 
 Parameter | Description
 ----------|------------
 c | new color of the font used by the text
 
-### setTopPadding
+## setTopPadding
 
 Sets how much padding is above the text.
 
-'''
+```
 bool setTopPadding(uint pad);
-'''
+```
 
 Parameter | Description
 ----------|------------
 pad | amount of top padding in pixels
 
-### setBottomPadding
+## setBottomPadding
 
 Sets how much padding is below the text.
 
-'''
+```
 bool setBottomPadding(uint pad);
-'''
+```
 
 Parameter | Description
 ----------|------------
 pad | amount of bottom padding in pixels
 
-### setLeftPadding
+## setLeftPadding
 
 Sets how much padding is to the left of the text.
 
-'''
+```
 bool setLeftPadding(uint pad);
-'''
+```
 
 Parameter | Description
 ----------|------------
 pad | amount of left padding in pixels
 
-### setRightPadding
+## setRightPadding
 
 Sets how much padding is to the right the text.
 
-'''
+```
 bool setRightPadding(uint pad);
-'''
+```
 
 Parameter | Description
 ----------|------------
 pad | amount of right padding in pixels
 
-### setPadding
+## setPadding
 
 Sets how much padding is around the text.
 
-'''
+```
 bool setPadding(uint pad);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -244,13 +242,13 @@ pad | amount of padding in pixels
 
 
 
-### load
+## load
 
 Load the font and text.
 
-'''
+```
 bool load(uint size, Color c, std::string s);
-'''
+```
 
 Parameter | Description
 ----------|------------

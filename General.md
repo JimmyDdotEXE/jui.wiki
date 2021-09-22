@@ -1,25 +1,23 @@
-# General
-
-[General.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/General.h)
+[General.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/General.h)\
 [General.cpp](https://github.com/JimmyDdotEXE/jui/blob/main/src/General.cpp)
 
 Stores color values.
 
 
 
-### Type Definitions
+# Type Definitions
 
-'''
+```
 typedef unsigned int uint;
 typedef unsigned char uchar;
 typedef enum {UNDEFINED, UNIX, WIN} e_os;
-'''
+```
 
 
 
-## Globals
+# Globals
 
-'''
+```
 extern e_os sys;
 extern std::string homeDir;
 
@@ -35,7 +33,7 @@ extern Color *lightTheme[];
 extern Color *accent;
 
 extern bool darkMode;
-'''
+```
 
 Global | Description
 -------|------------
@@ -53,43 +51,43 @@ darkMode | is the program in dark mode
 
 
 
-## Public Functions
+# Public Functions
 
-### start
+## start
 
 Start everything needed for the backend.
 
-'''
+```
 bool start();
-'''
+```
 
-### stop
+## stop
 
 Stop everything needed for the backend.
 
-'''
+```
 void stop();
-'''
+```
 
 
 
-### loadPalette
+## loadPalette
 
 Load the palette file the program will use.
 
-'''
+```
 void loadPalette();
-'''
+```
 
 
 
-### setCursor
+## setCursor
 
 Set what the cursor looks like.
 
-'''
+```
 bool setCursor(SDL_SystemCursor c);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -97,25 +95,25 @@ c | [SDL_SystemCursor](https://wiki.libsdl.org/SDL_SystemCursor) to set the curs
 
 
 
-### degreesToRadians
+## degreesToRadians
 
 Convert degrees to radians.
 
-'''
+```
 double degreesToRadians(double d);
-'''
+```
 
 Parameter | Description
 ----------|------------
 d | degrees to convert
 
-### radiansToDegrees
+## radiansToDegrees
 
 Convert radians to degrees.
 
-'''
+```
 double radiansToDegrees(double r);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -123,13 +121,13 @@ r | radians to degrees
 
 
 
-### isNumeric
+## isNumeric
 
 Is the given string numeric?
 
-'''
+```
 bool isNumeric(std::string s);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -137,37 +135,37 @@ s | string to check
 
 
 
-### numString
+## numString
 
 Convert a given int to a string.
 
-'''
+```
 std::string numString(int num);
-'''
+```
 
 Parameter | Description
 ----------|------------
 num | int to convert
 
-### stringInt
+## stringInt
 
 Convert a given string into an int.
 
-'''
+```
 int stringInt(std::string s);
-'''
+```
 
 Parameter | Description
 ----------|------------
 s | string to convert
 
-### stringLower
+## stringLower
 
 Convert all characters of a string to lowercase.
 
-'''
+```
 std::string stringLower(std::string s);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -175,10 +173,10 @@ s | string to convert to lowercase
 
 
 
-### round
+## round
 
 Round a double based it's decimal.
 
-'''
+```
 double round(double n);
-'''
+```

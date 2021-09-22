@@ -1,18 +1,16 @@
-# Control
-
-[Control.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/controls/Control.h)
+[Control.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/controls/Control.h)\
 [Control.cpp](https://github.com/JimmyDdotEXE/jui/blob/main/src/controls/Control.cpp)
 
 The Control class is the base class for all JUI control elements.
 It is derived from the DrawObject class so it inherits that class' members.
 
-'''
+```
 Control();
-'''
+```
 
 
 
-## Member Variables
+# Member Variables
 
 Member | Description
 -------|------------
@@ -28,154 +26,154 @@ bool locksForceResize | do the edge locks for the control to change size?
 
 
 
-## Public Functions
+# Public Functions
 
-### getActive
+## getActive
 
 Tells if the control is currently active.
 
-'''
+```
 bool getActive();
-'''
+```
 
-### getVisible
+## getVisible
 
 Tells if the control is visible.
 
-'''
+```
 bool getVisible();
-'''
+```
 
-### getLeftLock
+## getLeftLock
 
 Tells if the control is locked to the left of the view.
 
-'''
+```
 bool getLeftLock();
-'''
+```
 
-### getRightLock
+## getRightLock
 
 Tells if the control is locked to the right of the view.
 
-'''
+```
 bool getRightLock();
-'''
+```
 
-### getTopLock
+## getTopLock
 
 Tells if the control is locked to the top of the view.
 
-'''
+```
 bool getTopLock();
-'''
+```
 
-### getBottomLock
+## getBottomLock
 
 Tells if the control is locked to the bottom of the view.
 
-'''
+```
 bool getBottomLock();
-'''
+```
 
-### getLockResize
+## getLockResize
 
 Tells if any edge locks will force the control to stretch when the view is resized.
 
-'''
+```
 bool getLockResize();
-'''
+```
 
-### getWindow
+## getWindow
 
 Get the Window currently handling the control.
 
-'''
+```
 Window *getWindow();
-'''
+```
 
 
 
 
-### setVisible
+## setVisible
 
 Set if the control is visible.
 
-'''
+```
 bool setVisible(bool b);
-'''
+```
 
 Parameter | Description
 ----------|------------
 b | is the control visible?
 
-### setLeftLock
+## setLeftLock
 
 Set if the control is locked to the left to the view.
 
-'''
+```
 bool setLeftLock(bool b);
-'''
+```
 
 Parameter | Description
 ----------|------------
 b | is the control locked to the left of the view?
 
-### setRightLock
+## setRightLock
 
 Set if the control is locked to the right to the view.
 
-'''
+```
 bool setRightLock(bool b);
-'''
+```
 
 Parameter | Description
 ----------|------------
 b | is the control locked to the right of the view?
 
-### setTopLock
+## setTopLock
 
 Set if the control is locked to the top to the view.
 
-'''
+```
 bool setTopLock(bool b);
-'''
+```
 
 Parameter | Description
 ----------|------------
 b | is the control locked to the top of the view?
 
-### setBottomLock
+## setBottomLock
 
 Set if the control is locked to the bottom to the view.
 
-'''
+```
 bool setBottomLock(bool b);
-'''
+```
 
 Parameter | Description
 ----------|------------
 b | is the control locked to the bottom of the view?
 
-### setLockResize
+## setLockResize
 
 Set if edge locks force the control to change size when the view is resized.
 
-'''
+```
 bool setLockResize(bool b);
-'''
+```
 
 Parameter | Description
 ----------|------------
 b | Will the edge locks force the control to resize when the view resizes?
 
-### setWindow
+## setWindow
 
 Set the window that's managing the control.
 
-'''
+```
 bool setWindow(Window *win);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -184,13 +182,13 @@ win | pointer to the Window that will handle the control
 
 
 
-### handleEvent
+## handleEvent
 
 Check is the control has a use for the given event. If it does, take the appropriate action.
 
-'''
+```
 bool handleEvent(Event *event);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -198,24 +196,24 @@ event | pointer to the Event to try to use
 
 
 
-### updateTheme
+## updateTheme
 
 Update the theme of the control.
 
-'''
+```
 bool updateTheme();
-'''
+```
 
 
 
 
-## Protected Functions
+# Protected Functions
 
 
-### update
+## update
 
 Update anything the control needs updated.
 
-'''
+```
 void update();
-'''
+```

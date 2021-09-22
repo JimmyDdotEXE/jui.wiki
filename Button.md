@@ -1,6 +1,4 @@
-# Button
-
-[Button.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/controls/Button.h)
+[Button.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/controls/Button.h)\
 [Button.cpp](https://github.com/JimmyDdotEXE/jui/blob/main/src/controls/Button.cpp)
 
 A Button is a control to handle click events.
@@ -9,9 +7,9 @@ A derived class is needed to define what a Button does on left, right, or middle
 [ComboBox](https://github.com/JimmyDdotEXE/jui/blob/main/src/controls/ComboBox.cpp) has a good
 example of this in the form of the ComboBoxButton class.
 
-'''
+```
 Button(int x, int y, std::string lab);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -19,9 +17,9 @@ x | X position
 y | Y position
 lab | Text label
 
-'''
+```
 Button(int x, int y, Icon *ico);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -33,7 +31,7 @@ ico | Button icon
 
 
 
-## Member Variables
+# Member Variables
 
 Member | Description
 -------|------------
@@ -46,69 +44,69 @@ bool hasMiddleClick | Can the Button handle middle clicks?
 
 
 
-## Public Functions
+# Public Functions
 
-### getLabel
+## getLabel
 
 Returns the label of the Button.
 
-'''
+```
 std::string getLabel();
-'''
+```
 
-### getIcon
+## getIcon
 
 Returns a pointer to the Icon of the Button.
 
-'''
+```
 Icon *getIcon();
-'''
+```
 
 
 
-### setActive
+## setActive
 
 Sets if the control is active.
 
-'''
+```
 bool setActive(bool b);
-'''
+```
 
 Parameter | Description
 ----------|------------
 b | is the control active?
 
-### setFocus
+## setFocus
 
 Set if the control is in focus.
 
-'''
+```
 bool setFocus(bool b);
-'''
+```
 
 Parameter | Description
 ----------|------------
 b | is the control in focus?
 
-### setLabel
+## setLabel
 
 Sets the text label of the Button.
 
-'''
+```
 bool setLabel(std::string lab);
-'''
+```
 
 Parameter | Description
 ----------|------------
 lab | new text label of the Button
 
-### setIcon
+## setIcon
 
 Sets the Icon of the Button.
 
-'''
+```
 bool setIcon(Icon *ico);
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -116,26 +114,26 @@ ico | new Icon of the Button
 
 
 
-### leftClick
+## leftClick
 
 What happens when the Button is left clicked.
 
-'''
+```
 bool leftClick();
-'''
+```
 
-### rightClick
+## rightClick
 
 What happens when the Button is right clicked.
 
-'''
+```
 bool rightClick();
-'''
+```
 
-### middleClick
+## middleClick
 
 What happens when the Button is middle clicked.
 
-'''
+```
 bool middleClick();
-'''
+```

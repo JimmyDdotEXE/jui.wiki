@@ -1,14 +1,12 @@
-# TextBox
-
-[TextBox.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/controls/TextBox.h)
+[TextBox.h](https://github.com/JimmyDdotEXE/jui/blob/main/include/controls/TextBox.h)\
 [TextBox.cpp](https://github.com/JimmyDdotEXE/jui/blob/main/src/controls/TextBox.cpp)
 
 A TextBox is a control used to collect text from the user.
 It is derived from the Control class and inherits its members.
 
-'''
+```
 TextBox(int x, int y, uint w=120, uint h=24, std::string txt="");
-'''
+```
 
 Parameter | Description
 ----------|------------
@@ -21,7 +19,7 @@ txt | label of the TextBox. Defaults to an empty string.
 
 
 
-## Member Variables
+# Member Variables
 
 Member | Description
 -------|------------
@@ -42,49 +40,49 @@ uint startTime | time in milliseconds that the TextBox was made active
 
 
 
-## Public Functions
+# Public Functions
 
-### getText
+## getText
 
 Returns the text in the TextBox.
 
-'''
+```
 std::string getText();
-'''
+```
 
 
 
-### setActive
+## setActive
 
 Sets the control to be active.
 
-'''
+```
 bool setActive(bool b);
-'''
+```
 
 Parameter | Description
 ----------|------------
 b | is the control active?
 
-### setFocus
+## setFocus
 
 Sets if the control is in focus.
 
-'''
+```
 bool setFocus(bool b);
-'''
+```
 
 Parameter | Description
 ----------|------------
 b | is the control in focus?
 
-### setText
+## setText
 
 Sets the text of the TextBox.
 
-'''
+```
 bool setText(std::string s);
-'''
+```
 
 Parameter | Description
 ----------|------------
