@@ -12,7 +12,7 @@ easier to both develop and use.
 
 ## Wiki Directory
 
-* [Installation](https://github.com/JimmyDdotEXE/jui/wiki/Installation)
+* [Installation](https://github.com/JimmyDdotEXE/jui/wiki/Install)
 * [Getting Started](https://github.com/JimmyDdotEXE/jui/wiki/Getting-Started)
 
 * [Color](https://github.com/JimmyDdotEXE/jui/wiki/Color)
